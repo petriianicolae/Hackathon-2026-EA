@@ -1,0 +1,42 @@
+===== SIGN NET [2048, 128, 64, 6] =====
+relu     val acc 0.985  val loss 0.172
+tanh     val acc 0.985  val loss 0.138
+sigmoid  val acc 0.985  val loss 0.103
+chosen: sigmoid (best epoch 33)
+test accuracy: 0.985  (67/68)
+confusion matrix on test (rows = true, cols = predicted)
+            TURN_L TURN_R ROUNDA LIGHTN   FUEL   NONE
+TURN_LEFT        6      0      0      0      0      0
+TURN_RIGHT       0      5      0      0      0      0
+ROUNDABOUT       0      0     16      0      0      0
+LIGHTNING        0      0      0      4      0      0
+FUEL             0      0      0      0      5      0
+NONE             0      0      1      0      0     31
+
+===== DIGIT NET [784, 128, 64, 4] =====
+relu     val acc 1.000  val loss 0.000
+tanh     val acc 1.000  val loss 0.000
+sigmoid  val acc 1.000  val loss 0.000
+chosen: relu (best epoch 55)
+test accuracy: 1.000  (16/16)
+confusion matrix on test (rows = true, cols = predicted)
+                 2      3      4      X
+2                5      0      0      0
+3                0      6      0      0
+4                0      0      5      0
+X                0      0      0      0
+
+===== NUMBER NET [3072, 128, 64, 3] =====
+relu     val acc 1.000  val loss 0.002
+tanh     val acc 1.000  val loss 0.001
+sigmoid  val acc 1.000  val loss 0.004
+chosen: tanh (best epoch 28)
+test accuracy: 0.938  (15/16)
+confusion matrix on test (rows = true, cols = predicted)
+                 2      3      4
+2                5      0      0
+3                0      6      0
+4                0      1      4
+
+===== ROUNDABOUT NUMBER on camera-like blurry val+test signs =====
+accuracy 0.882 (186 frames)
