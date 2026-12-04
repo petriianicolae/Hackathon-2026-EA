@@ -87,12 +87,22 @@ SEARCH_TIME = 2.0
 # or keep going straight if it was straight (gap in the line)
 LOST_OUTER = 0.80
 LOST_INNER = -0.40
-# Camera as an extra line sensor (line_camera.py): it sees exactly where the line is
-# and where it goes ahead, the 3 IR sensors only say left / middle / right.
+# Camera as a look-ahead line sensor (line_camera.py). It's tilted up, so the line it sees
+# is far in front of the car = what's COMING, not where the car is now. So:
+#  - the IR sensors steer (they know where the car is now)
+#  - a curve coming up -> slow down before it (CURVE_SLOWDOWN)
+#  - a small early push into the curve (CAM_FF)
+#  - IR lost the line -> the camera says where it went
 CAM_LINE = True             # use the camera for line following
-CAM_BLEND = 0.5             # 0 = only IR, 1 = only camera (when both see the line)
-CAM_NEAR_W = 0.6            # camera error = near part of the line ...
-CAM_FAR_W = 0.4             # ... + where it goes ahead (starts corners earlier)
+CAM_BLEND = 0.0             # mix camera into the position error when IR sees the line (0 = IR only,
+                            # raise it only if the camera is tilted down and sees the floor near the car)
+CAM_NEAR_W = 0.6            # look-ahead = bottom of the picture ...
+CAM_FAR_W = 0.4             # ... + top of the picture (further ahead)
+CAM_FF = 0.05               # early steering into a coming curve (duty at full look-ahead), 0 = off
+IR_LOST_TRUST = 0.6         # s, IR just lost the line -> keep steering by where IR saw it last,
+                            # only after this ask the camera (it sees the future, not where the line is now)
+CURVE_SLOWDOWN = 0.40       # a sharp curve ahead -> speed down by this part (0.4 = 40 % slower)
+CURVE_FULL = 0.5            # look-ahead from which the slowdown is full (0 = straight ahead, 1 = frame edge)
 CAM_MAX_AGE = 0.35          # s, older camera results are not used
 # sharp corner: pivot hard instead of a soft PID curve
 CORNER_PIVOT = True
@@ -527,6 +537,9 @@ class Robot:
         self.last_error_now = 0.0
         self.ir_error = None
         self.cam_error = None
+        self.look = 0.0
+        self.curve_ahead = 0.0
+        self.ir_seen_t = time.monotonic()
         self.last_dist = None
         self.loop_hz = 0.0
         self.rb_ignore_until = 0.0
@@ -774,14 +787,19 @@ class Robot:
 
         error, seen = line_error(l, m, r, self.last_error)
         self.ir_error = error if seen else None
-        # camera: exact position of the line + where it goes ahead
+        if seen:
+            self.ir_seen_t = now
+        # camera = what's coming (it looks far ahead)
         self.cam_error = None
+        self.look = 0.0
         cam = self.vf.cam_line
         if CAM_LINE and cam and cam[3] and now - cam[0] < CAM_MAX_AGE:
-            self.cam_error = max(-3.0, min(3.0, 3.0 * (CAM_NEAR_W * cam[1] + CAM_FAR_W * cam[2])))
-            # both see it -> mix; only the camera sees it -> camera alone (no "line lost")
-            error = self.cam_error if not seen else (1 - CAM_BLEND) * error + CAM_BLEND * self.cam_error
-            seen = True
+            self.look = max(-1.0, min(1.0, CAM_NEAR_W * cam[1] + CAM_FAR_W * cam[2]))
+            self.cam_error = 3.0 * self.look
+            if seen:
+                error = (1 - CAM_BLEND) * error + CAM_BLEND * self.cam_error
+            elif now - self.ir_seen_t > IR_LOST_TRUST:
+                error, seen = self.cam_error, True      # IR lost it for a while, the camera knows where it went
         self.last_error_now = error
         if seen:
             if self.line_lost:
@@ -806,9 +824,12 @@ class Robot:
 
         # 5. PID drive
         target = self.target_speed(now)
+        # curve coming up (seen by the camera) -> slow down before we get there
+        self.curve_ahead = min(1.0, abs(self.look) / max(CURVE_FULL, 1e-3))
+        target *= 1.0 - CURVE_SLOWDOWN * self.curve_ahead
         step = ACCEL * LOOP_DT
         self.speed += max(-step, min(step, target - self.speed))
-        corr = self.pid.update(error, now)
+        corr = self.pid.update(error, now) + CAM_FF * self.look   # + a small early push into the curve
         if CORNER_PIVOT and abs(error) >= CORNER_ERROR:
             # only the outer sensor sees the line = sharp corner: outer wheel pushes,
             # inner wheel goes backwards, the car turns on the spot

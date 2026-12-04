@@ -44,10 +44,14 @@ PARAMS = [
         ("ACCEL", 0.2, 5, 0.1, "how fast the speed changes (duty per second)"),
     ]),
     ("Camera line following", [
-        ("CAM_LINE", None, None, None, "use the camera as a line sensor too"),
-        ("CAM_BLEND", 0, 1, 0.05, "0 = only IR sensors, 1 = only camera (when both see the line)"),
-        ("CAM_NEAR_W", 0, 1, 0.05, "weight of the line right in front of the car"),
-        ("CAM_FAR_W", 0, 1, 0.05, "weight of where the line goes ahead - higher = starts corners earlier"),
+        ("CAM_LINE", None, None, None, "use the camera (look-ahead: curves coming, line lost)"),
+        ("CURVE_SLOWDOWN", 0, 0.9, 0.05, "curve coming -> slow down by this part before it"),
+        ("CURVE_FULL", 0.1, 1, 0.05, "how bent the line ahead must be for the full slowdown"),
+        ("CAM_FF", 0, 0.5, 0.01, "early steering into a coming curve (0 = off)"),
+        ("IR_LOST_TRUST", 0, 3, 0.05, "s, IR lost the line -> steer by IR's last side this long before asking the camera"),
+        ("CAM_BLEND", 0, 1, 0.05, "mix the camera into the position (keep 0 unless the camera sees the floor near the car)"),
+        ("CAM_NEAR_W", 0, 1, 0.05, "look-ahead: weight of the bottom of the picture"),
+        ("CAM_FAR_W", 0, 1, 0.05, "look-ahead: weight of the top of the picture (further)"),
         ("CAM_MAX_AGE", 0.1, 1, 0.05, "s, older camera results are ignored"),
         ("C.LINE_ROI_TOP", 0.2, 0.9, 0.01, "look for the line from this height down (part of the frame)"),
         ("C.LINE_DARK_REL", 0.3, 0.95, 0.01, "tape = darker than this part of the floor next to it"),
@@ -274,7 +278,8 @@ class Dashboard:
                     cv2.line(img, a, b, (255, 255, 0), 3)
                 for p in pts:
                     cv2.circle(img, p, 6, (255, 255, 0), -1)
-                text(img, f"LINE near {cam[1]:+.2f} far {cam[2]:+.2f}", (8, hh - 40), (255, 255, 0), 0.55)
+                text(img, f"LINE AHEAD near {cam[1]:+.2f} far {cam[2]:+.2f}  curve {self.robot.curve_ahead * 100:.0f}%",
+                     (8, hh - 40), (255, 255, 0), 0.55)
             else:
                 text(img, "LINE: camera doesn't see it", (8, hh - 40), (0, 140, 255), 0.55)
         for ellipse, name, prob in signs:
@@ -333,6 +338,7 @@ class Dashboard:
             "error": round(r.last_error_now, 2),
             "ir_error": r.ir_error,
             "cam_error": None if r.cam_error is None else round(r.cam_error, 2),
+            "curve_ahead": round(r.curve_ahead, 2),
             "votes": r.vf.votes(),
             "line_lost": r.line_lost,
             "speed": round(r.speed, 3),
@@ -578,6 +584,7 @@ details{border-top:1px solid var(--line);padding:6px 0}summary{cursor:pointer;fo
   <div class="card" style="margin-top:12px"><h2>Telemetry</h2><div class="grid">
     <div class="kv"><b>error (used)</b><span id="err">-</span></div>
     <div class="kv"><b>IR / camera error</b><span id="errs" style="font-size:15px">-</span></div>
+    <div class="kv"><b>curve ahead</b><span id="curve">-</span></div>
     <div class="kv"><b>ultrasonic</b><span id="dist">-</span></div>
     <div class="kv"><b>light</b><span id="light">-</span></div>
     <div class="kv"><b>speed / mode</b><span id="spd">-</span></div>
@@ -617,7 +624,8 @@ async function tick(){
     ['L','M','R'].forEach((k,i)=>$('s'+k).classList.toggle('on',t.sensors[i]));
     bar($('mL'),t.motors[0]);bar($('mR'),t.motors[1]);$('mLv').textContent=t.motors[0].toFixed(2);$('mRv').textContent=t.motors[1].toFixed(2);
     $('err').textContent=t.line_lost?'lost':t.error;
-    $('errs').textContent=(t.ir_error===null?'-':t.ir_error)+' / '+(t.cam_error===null?'-':t.cam_error);$('dist').textContent=t.distance_cm===null?'-':t.distance_cm+' cm';
+    $('errs').textContent=(t.ir_error===null?'-':t.ir_error)+' / '+(t.cam_error===null?'-':t.cam_error);
+    $('curve').textContent=Math.round(t.curve_ahead*100)+' %';$('dist').textContent=t.distance_cm===null?'-':t.distance_cm+' cm';
     const lc={red:'#ff5c5c',yellow:'#ffc34d',green:'#3ecf6e'}[t.light]||'#444';
     $('light').innerHTML=`<i class=light style="background:${lc}"></i>${t.light||'-'}`;
     $('spd').textContent=t.speed.toFixed(2)+' / '+t.speed_mode;$('pend').textContent=t.pending_turn||'-';
