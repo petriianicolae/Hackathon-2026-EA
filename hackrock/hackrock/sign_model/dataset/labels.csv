@@ -1,0 +1,450 @@
+split,class,digit,sample,source_photo
+test,FUEL,,20261204_190234_0,20261204_190234.jpg
+test,FUEL,,20261204_190313(0)_0,20261204_190313(0).jpg
+test,FUEL,,20261204_190315(1)_0,20261204_190315(1).jpg
+test,FUEL,,20261204_190316(0)_0,20261204_190316(0).jpg
+test,FUEL,,WhatsApp_Image_2026-12-04_at_18.13.01_0,WhatsApp Image 2026-12-04 at 18.13.01.jpeg
+test,LIGHTNING,,20261204_190153_0,20261204_190153.jpg
+test,LIGHTNING,,20261204_190154(1)_0,20261204_190154(1).jpg
+test,LIGHTNING,,20261204_190155(0)_0,20261204_190155(0).jpg
+test,LIGHTNING,,20261204_190156(1)_0,20261204_190156(1).jpg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.34_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.34 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.34_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.34 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.35_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.35 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.35_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.35 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.36_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.36 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.36_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.36 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.36_bg0,WhatsApp Image 2026-12-04 at 18.12.36.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.36_bg1,WhatsApp Image 2026-12-04 at 18.12.36.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_(3)_bg0,WhatsApp Image 2026-12-04 at 18.12.37 (3).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_(3)_bg1,WhatsApp Image 2026-12-04 at 18.12.37 (3).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_bg0,WhatsApp Image 2026-12-04 at 18.12.37.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_bg1,WhatsApp Image 2026-12-04 at 18.12.37.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.39_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.39 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.39_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.39 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_(3)_bg0,WhatsApp Image 2026-12-04 at 18.12.40 (3).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_(3)_bg1,WhatsApp Image 2026-12-04 at 18.12.40 (3).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.43_bg0,WhatsApp Image 2026-12-04 at 18.12.43.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.43_bg1,WhatsApp Image 2026-12-04 at 18.12.43.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.45 (2).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.45 (2).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_bg0,WhatsApp Image 2026-12-04 at 18.12.45.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_bg1,WhatsApp Image 2026-12-04 at 18.12.45.jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.46_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.46 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.46_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.46 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.46_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.46 (2).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.46_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.46 (2).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_(3)_bg0,WhatsApp Image 2026-12-04 at 18.12.48 (3).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_(3)_bg1,WhatsApp Image 2026-12-04 at 18.12.48 (3).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.57_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.57 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.12.57_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.57 (1).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.13.37_(6)_bg0,WhatsApp Image 2026-12-04 at 18.13.37 (6).jpeg
+test,NONE,,WhatsApp_Image_2026-12-04_at_18.13.37_(6)_bg1,WhatsApp Image 2026-12-04 at 18.13.37 (6).jpeg
+test,ROUNDABOUT,2,20261204_190326_0,20261204_190326.jpg
+test,ROUNDABOUT,2,20261204_190329(0)_0,20261204_190329(0).jpg
+test,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.50_(3)_0,WhatsApp Image 2026-12-04 at 20.03.50 (3).jpeg
+test,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.50_0,WhatsApp Image 2026-12-04 at 20.03.50.jpeg
+test,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.52_0,WhatsApp Image 2026-12-04 at 20.03.52.jpeg
+test,ROUNDABOUT,3,20261204_190128_0,20261204_190128.jpg
+test,ROUNDABOUT,3,20261204_190130_0,20261204_190130.jpg
+test,ROUNDABOUT,3,20261204_190135(0)_0,20261204_190135(0).jpg
+test,ROUNDABOUT,3,20261204_200841(1)_0,20261204_200841(1).jpg
+test,ROUNDABOUT,3,20261204_200842_0,20261204_200842.jpg
+test,ROUNDABOUT,3,20261204_200908(0)_0,20261204_200908(0).jpg
+test,ROUNDABOUT,4,20261204_190019(0)_0,20261204_190019(0).jpg
+test,ROUNDABOUT,4,20261204_190019(3)_0,20261204_190019(3).jpg
+test,ROUNDABOUT,4,20261204_200808_0,20261204_200808.jpg
+test,ROUNDABOUT,4,20261204_200841(1)_1,20261204_200841(1).jpg
+test,ROUNDABOUT,4,20261204_200842_1,20261204_200842.jpg
+test,TURN_LEFT,,20261204_190037(0)_0,20261204_190037(0).jpg
+test,TURN_LEFT,,20261204_190038(0)_0,20261204_190038(0).jpg
+test,TURN_LEFT,,20261204_190043(0)_0,20261204_190043(0).jpg
+test,TURN_LEFT,,20261204_190044(0)_0,20261204_190044(0).jpg
+test,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.36_(5)_0,WhatsApp Image 2026-12-04 at 18.13.36 (5).jpeg
+test,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.36_(6)_0,WhatsApp Image 2026-12-04 at 18.13.36 (6).jpeg
+test,TURN_RIGHT,,20261204_190100(0)_0,20261204_190100(0).jpg
+test,TURN_RIGHT,,20261204_190105_0,20261204_190105.jpg
+test,TURN_RIGHT,,20261204_190106_0,20261204_190106.jpg
+test,TURN_RIGHT,,20261204_190109(0)_0,20261204_190109(0).jpg
+test,TURN_RIGHT,,20261204_200842_2,20261204_200842.jpg
+train,FUEL,,20261204_190233(0)_0,20261204_190233(0).jpg
+train,FUEL,,20261204_190233_0,20261204_190233.jpg
+train,FUEL,,20261204_190313_0,20261204_190313.jpg
+train,FUEL,,20261204_190314_0,20261204_190314.jpg
+train,FUEL,,20261204_190315_0,20261204_190315.jpg
+train,FUEL,,20261204_190316_0,20261204_190316.jpg
+train,FUEL,,20261204_190317(0)_0,20261204_190317(0).jpg
+train,FUEL,,20261204_190317_0,20261204_190317.jpg
+train,FUEL,,20261204_190318(0)_0,20261204_190318(0).jpg
+train,FUEL,,20261204_190318(1)_0,20261204_190318(1).jpg
+train,FUEL,,20261204_190319_0,20261204_190319.jpg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_18.12.58_(4)_0,WhatsApp Image 2026-12-04 at 18.12.58 (4).jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_18.12.58_0,WhatsApp Image 2026-12-04 at 18.12.58.jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_18.12.59_(4)_0,WhatsApp Image 2026-12-04 at 18.12.59 (4).jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_18.12.59_0,WhatsApp Image 2026-12-04 at 18.12.59.jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_18.13.00_(4)_0,WhatsApp Image 2026-12-04 at 18.13.00 (4).jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_18.13.00_(5)_0,WhatsApp Image 2026-12-04 at 18.13.00 (5).jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_18.13.02_0,WhatsApp Image 2026-12-04 at 18.13.02.jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_20.03.52_(7)_0,WhatsApp Image 2026-12-04 at 20.03.52 (7).jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_20.03.52_(8)_0,WhatsApp Image 2026-12-04 at 20.03.52 (8).jpeg
+train,FUEL,,WhatsApp_Image_2026-12-04_at_20.03.52_(9)_0,WhatsApp Image 2026-12-04 at 20.03.52 (9).jpeg
+train,LIGHTNING,,20261204_190150_0,20261204_190150.jpg
+train,LIGHTNING,,20261204_190151(0)_0,20261204_190151(0).jpg
+train,LIGHTNING,,20261204_190151_0,20261204_190151.jpg
+train,LIGHTNING,,20261204_190152(0)_0,20261204_190152(0).jpg
+train,LIGHTNING,,20261204_190152(1)_0,20261204_190152(1).jpg
+train,LIGHTNING,,20261204_190152_0,20261204_190152.jpg
+train,LIGHTNING,,20261204_190153(0)_0,20261204_190153(0).jpg
+train,LIGHTNING,,20261204_190154(0)_0,20261204_190154(0).jpg
+train,LIGHTNING,,20261204_190154_0,20261204_190154.jpg
+train,LIGHTNING,,20261204_190155_0,20261204_190155.jpg
+train,LIGHTNING,,20261204_190156(0)_0,20261204_190156(0).jpg
+train,LIGHTNING,,20261204_190156_0,20261204_190156.jpg
+train,LIGHTNING,,20261204_190157_0,20261204_190157.jpg
+train,LIGHTNING,,20261204_190158(0)_0,20261204_190158(0).jpg
+train,LIGHTNING,,20261204_190158_0,20261204_190158.jpg
+train,LIGHTNING,,WhatsApp_Image_2026-12-04_at_18.13.34_(1)_0,WhatsApp Image 2026-12-04 at 18.13.34 (1).jpeg
+train,LIGHTNING,,WhatsApp_Image_2026-12-04_at_18.13.34_(2)_0,WhatsApp Image 2026-12-04 at 18.13.34 (2).jpeg
+train,LIGHTNING,,WhatsApp_Image_2026-12-04_at_18.13.36_(1)_0,WhatsApp Image 2026-12-04 at 18.13.36 (1).jpeg
+train,NONE,,20261204_200849_0,20261204_200849.jpg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.32_bg0,WhatsApp Image 2026-12-04 at 18.12.32.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.32_bg1,WhatsApp Image 2026-12-04 at 18.12.32.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.33 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.33 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(3)_bg0,WhatsApp Image 2026-12-04 at 18.12.33 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(3)_bg1,WhatsApp Image 2026-12-04 at 18.12.33 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(4)_bg0,WhatsApp Image 2026-12-04 at 18.12.33 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(4)_bg1,WhatsApp Image 2026-12-04 at 18.12.33 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_bg0,WhatsApp Image 2026-12-04 at 18.12.33.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_bg1,WhatsApp Image 2026-12-04 at 18.12.33.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.34_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.34 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.34_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.34 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.35_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.35 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.35_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.35 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.37 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.37 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.38_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.38 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.38_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.38 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.38_bg0,WhatsApp Image 2026-12-04 at 18.12.38.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.38_bg1,WhatsApp Image 2026-12-04 at 18.12.38.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.39_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.39 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.39_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.39 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.39_bg0,WhatsApp Image 2026-12-04 at 18.12.39.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.39_bg1,WhatsApp Image 2026-12-04 at 18.12.39.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.40 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.40 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.40 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.40 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_bg0,WhatsApp Image 2026-12-04 at 18.12.40.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.40_bg1,WhatsApp Image 2026-12-04 at 18.12.40.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.41_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.41 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.41_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.41 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.41_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.41 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.41_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.41 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.41_bg0,WhatsApp Image 2026-12-04 at 18.12.41.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.41_bg1,WhatsApp Image 2026-12-04 at 18.12.41.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.42_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.42 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.42_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.42 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.42_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.42 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.42_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.42 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.44_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.44 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.44_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.44 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.44_bg0,WhatsApp Image 2026-12-04 at 18.12.44.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.44_bg1,WhatsApp Image 2026-12-04 at 18.12.44.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.45 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.45 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_(3)_bg0,WhatsApp Image 2026-12-04 at 18.12.45 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.45_(3)_bg1,WhatsApp Image 2026-12-04 at 18.12.45 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.46_bg0,WhatsApp Image 2026-12-04 at 18.12.46.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.46_bg1,WhatsApp Image 2026-12-04 at 18.12.46.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.47_bg0,WhatsApp Image 2026-12-04 at 18.12.47.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.47_bg1,WhatsApp Image 2026-12-04 at 18.12.47.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.48 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.48 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.48 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.48 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_bg0,WhatsApp Image 2026-12-04 at 18.12.48.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.48_bg1,WhatsApp Image 2026-12-04 at 18.12.48.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.49_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.49 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.49_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.49 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.49_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.49 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.49_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.49 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.49_bg0,WhatsApp Image 2026-12-04 at 18.12.49.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.49_bg1,WhatsApp Image 2026-12-04 at 18.12.49.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.50_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.50 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.50_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.50 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.50_bg0,WhatsApp Image 2026-12-04 at 18.12.50.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.50_bg1,WhatsApp Image 2026-12-04 at 18.12.50.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.51_bg0,WhatsApp Image 2026-12-04 at 18.12.51.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.51_bg1,WhatsApp Image 2026-12-04 at 18.12.51.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.58 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.58 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(5)_bg0,WhatsApp Image 2026-12-04 at 18.12.58 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(5)_bg1,WhatsApp Image 2026-12-04 at 18.12.58 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.59_(3)_bg0,WhatsApp Image 2026-12-04 at 18.12.59 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.59_(3)_bg1,WhatsApp Image 2026-12-04 at 18.12.59 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.59_(5)_bg0,WhatsApp Image 2026-12-04 at 18.12.59 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.12.59_(5)_bg1,WhatsApp Image 2026-12-04 at 18.12.59 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.00_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.00 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.00_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.00 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.00_bg0,WhatsApp Image 2026-12-04 at 18.13.00.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.00_bg1,WhatsApp Image 2026-12-04 at 18.13.00.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.01 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.01 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.01 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.01 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(3)_bg0,WhatsApp Image 2026-12-04 at 18.13.01 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(3)_bg1,WhatsApp Image 2026-12-04 at 18.13.01 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(4)_bg0,WhatsApp Image 2026-12-04 at 18.13.01 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(4)_bg1,WhatsApp Image 2026-12-04 at 18.13.01 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(5)_bg0,WhatsApp Image 2026-12-04 at 18.13.01 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(5)_bg1,WhatsApp Image 2026-12-04 at 18.13.01 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(6)_bg0,WhatsApp Image 2026-12-04 at 18.13.01 (6).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.01_(6)_bg1,WhatsApp Image 2026-12-04 at 18.13.01 (6).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.03_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.03 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.03_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.03 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.03_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.03 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.03_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.03 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.03_bg0,WhatsApp Image 2026-12-04 at 18.13.03.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.03_bg1,WhatsApp Image 2026-12-04 at 18.13.03.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.26_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.26 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.26_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.26 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.27 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.27 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.27 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.27 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_(3)_bg0,WhatsApp Image 2026-12-04 at 18.13.27 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_(3)_bg1,WhatsApp Image 2026-12-04 at 18.13.27 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_bg0,WhatsApp Image 2026-12-04 at 18.13.27.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.27_bg1,WhatsApp Image 2026-12-04 at 18.13.27.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.28_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.28 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.28_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.28 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.34_(3)_bg0,WhatsApp Image 2026-12-04 at 18.13.34 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.34_(3)_bg1,WhatsApp Image 2026-12-04 at 18.13.34 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.34_(4)_bg0,WhatsApp Image 2026-12-04 at 18.13.34 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.34_(4)_bg1,WhatsApp Image 2026-12-04 at 18.13.34 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.35 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.35 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.35 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.35 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(4)_bg0,WhatsApp Image 2026-12-04 at 18.13.35 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(4)_bg1,WhatsApp Image 2026-12-04 at 18.13.35 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(5)_bg0,WhatsApp Image 2026-12-04 at 18.13.35 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(5)_bg1,WhatsApp Image 2026-12-04 at 18.13.35 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_bg0,WhatsApp Image 2026-12-04 at 18.13.35.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_bg1,WhatsApp Image 2026-12-04 at 18.13.35.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.38 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.38 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.38 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.38 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(3)_bg0,WhatsApp Image 2026-12-04 at 18.13.38 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(3)_bg1,WhatsApp Image 2026-12-04 at 18.13.38 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(4)_bg0,WhatsApp Image 2026-12-04 at 18.13.38 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(4)_bg1,WhatsApp Image 2026-12-04 at 18.13.38 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(5)_bg0,WhatsApp Image 2026-12-04 at 18.13.38 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_(5)_bg1,WhatsApp Image 2026-12-04 at 18.13.38 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_bg0,WhatsApp Image 2026-12-04 at 18.13.38.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.38_bg1,WhatsApp Image 2026-12-04 at 18.13.38.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.39 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.39 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.39 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.39 (2).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(3)_bg0,WhatsApp Image 2026-12-04 at 18.13.39 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(3)_bg1,WhatsApp Image 2026-12-04 at 18.13.39 (3).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(4)_bg0,WhatsApp Image 2026-12-04 at 18.13.39 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(4)_bg1,WhatsApp Image 2026-12-04 at 18.13.39 (4).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(5)_bg0,WhatsApp Image 2026-12-04 at 18.13.39 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_(5)_bg1,WhatsApp Image 2026-12-04 at 18.13.39 (5).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_bg0,WhatsApp Image 2026-12-04 at 18.13.39.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.39_bg1,WhatsApp Image 2026-12-04 at 18.13.39.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.40_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.40 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.40_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.40 (1).jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.40_bg0,WhatsApp Image 2026-12-04 at 18.13.40.jpeg
+train,NONE,,WhatsApp_Image_2026-12-04_at_18.13.40_bg1,WhatsApp Image 2026-12-04 at 18.13.40.jpeg
+train,ROUNDABOUT,2,20261204_190325(0)_0,20261204_190325(0).jpg
+train,ROUNDABOUT,2,20261204_190325_0,20261204_190325.jpg
+train,ROUNDABOUT,2,20261204_190327(1)_0,20261204_190327(1).jpg
+train,ROUNDABOUT,2,20261204_190327_0,20261204_190327.jpg
+train,ROUNDABOUT,2,20261204_190328(0)_0,20261204_190328(0).jpg
+train,ROUNDABOUT,2,20261204_190328_0,20261204_190328.jpg
+train,ROUNDABOUT,2,20261204_190329_0,20261204_190329.jpg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.02_(2)_0,WhatsApp Image 2026-12-04 at 18.13.02 (2).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.02_(3)_0,WhatsApp Image 2026-12-04 at 18.13.02 (3).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.02_(4)_0,WhatsApp Image 2026-12-04 at 18.13.02 (4).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.03_(3)_0,WhatsApp Image 2026-12-04 at 18.13.03 (3).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.03_(4)_0,WhatsApp Image 2026-12-04 at 18.13.03 (4).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.03_(5)_0,WhatsApp Image 2026-12-04 at 18.13.03 (5).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.04_(1)_0,WhatsApp Image 2026-12-04 at 18.13.04 (1).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.04_0,WhatsApp Image 2026-12-04 at 18.13.04.jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.25_0,WhatsApp Image 2026-12-04 at 18.13.25.jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.26_0,WhatsApp Image 2026-12-04 at 18.13.26.jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.50_(1)_0,WhatsApp Image 2026-12-04 at 20.03.50 (1).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.50_(2)_0,WhatsApp Image 2026-12-04 at 20.03.50 (2).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.50_(4)_0,WhatsApp Image 2026-12-04 at 20.03.50 (4).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.51_0,WhatsApp Image 2026-12-04 at 20.03.51.jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.52_(3)_0,WhatsApp Image 2026-12-04 at 20.03.52 (3).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.52_(4)_0,WhatsApp Image 2026-12-04 at 20.03.52 (4).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.52_(5)_0,WhatsApp Image 2026-12-04 at 20.03.52 (5).jpeg
+train,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.52_(6)_0,WhatsApp Image 2026-12-04 at 20.03.52 (6).jpeg
+train,ROUNDABOUT,3,20261204_190122(0)_0,20261204_190122(0).jpg
+train,ROUNDABOUT,3,20261204_190122_0,20261204_190122.jpg
+train,ROUNDABOUT,3,20261204_190124(0)_0,20261204_190124(0).jpg
+train,ROUNDABOUT,3,20261204_190124_0,20261204_190124.jpg
+train,ROUNDABOUT,3,20261204_190125(0)_0,20261204_190125(0).jpg
+train,ROUNDABOUT,3,20261204_190125_0,20261204_190125.jpg
+train,ROUNDABOUT,3,20261204_190126(0)_0,20261204_190126(0).jpg
+train,ROUNDABOUT,3,20261204_190126_0,20261204_190126.jpg
+train,ROUNDABOUT,3,20261204_190127(0)_0,20261204_190127(0).jpg
+train,ROUNDABOUT,3,20261204_190127_0,20261204_190127.jpg
+train,ROUNDABOUT,3,20261204_190129(0)_0,20261204_190129(0).jpg
+train,ROUNDABOUT,3,20261204_190129_0,20261204_190129.jpg
+train,ROUNDABOUT,3,20261204_190130(0)_0,20261204_190130(0).jpg
+train,ROUNDABOUT,3,20261204_190131(0)_0,20261204_190131(0).jpg
+train,ROUNDABOUT,3,20261204_190131_0,20261204_190131.jpg
+train,ROUNDABOUT,3,20261204_190132_0,20261204_190132.jpg
+train,ROUNDABOUT,3,20261204_190133(0)_0,20261204_190133(0).jpg
+train,ROUNDABOUT,3,20261204_190133_0,20261204_190133.jpg
+train,ROUNDABOUT,3,20261204_190134(0)_0,20261204_190134(0).jpg
+train,ROUNDABOUT,3,20261204_190135_0,20261204_190135.jpg
+train,ROUNDABOUT,3,20261204_190136(0)_0,20261204_190136(0).jpg
+train,ROUNDABOUT,3,20261204_190136_0,20261204_190136.jpg
+train,ROUNDABOUT,3,20261204_190137_0,20261204_190137.jpg
+train,ROUNDABOUT,3,20261204_200852_0,20261204_200852.jpg
+train,ROUNDABOUT,3,20261204_200908(1)_0,20261204_200908(1).jpg
+train,ROUNDABOUT,3,20261204_200908_0,20261204_200908.jpg
+train,ROUNDABOUT,3,20261204_200909(0)_0,20261204_200909(0).jpg
+train,ROUNDABOUT,3,20261204_200909_0,20261204_200909.jpg
+train,ROUNDABOUT,4,20261204_190017(0)_0,20261204_190017(0).jpg
+train,ROUNDABOUT,4,20261204_190017(1)_0,20261204_190017(1).jpg
+train,ROUNDABOUT,4,20261204_190017(2)_0,20261204_190017(2).jpg
+train,ROUNDABOUT,4,20261204_190017(3)_0,20261204_190017(3).jpg
+train,ROUNDABOUT,4,20261204_190017_0,20261204_190017.jpg
+train,ROUNDABOUT,4,20261204_190018(1)_0,20261204_190018(1).jpg
+train,ROUNDABOUT,4,20261204_190018(2)_0,20261204_190018(2).jpg
+train,ROUNDABOUT,4,20261204_190018(4)_0,20261204_190018(4).jpg
+train,ROUNDABOUT,4,20261204_190018_0,20261204_190018.jpg
+train,ROUNDABOUT,4,20261204_190019(1)_0,20261204_190019(1).jpg
+train,ROUNDABOUT,4,20261204_190019_0,20261204_190019.jpg
+train,ROUNDABOUT,4,20261204_190020(0)_0,20261204_190020(0).jpg
+train,ROUNDABOUT,4,20261204_190020_0,20261204_190020.jpg
+train,ROUNDABOUT,4,20261204_190021_0,20261204_190021.jpg
+train,TURN_LEFT,,20261204_190032(0)_0,20261204_190032(0).jpg
+train,TURN_LEFT,,20261204_190033(0)_0,20261204_190033(0).jpg
+train,TURN_LEFT,,20261204_190033_0,20261204_190033.jpg
+train,TURN_LEFT,,20261204_190034(0)_0,20261204_190034(0).jpg
+train,TURN_LEFT,,20261204_190034_0,20261204_190034.jpg
+train,TURN_LEFT,,20261204_190035(0)_0,20261204_190035(0).jpg
+train,TURN_LEFT,,20261204_190035_0,20261204_190035.jpg
+train,TURN_LEFT,,20261204_190036(0)_0,20261204_190036(0).jpg
+train,TURN_LEFT,,20261204_190036_0,20261204_190036.jpg
+train,TURN_LEFT,,20261204_190037_0,20261204_190037.jpg
+train,TURN_LEFT,,20261204_190038_0,20261204_190038.jpg
+train,TURN_LEFT,,20261204_190039(0)_0,20261204_190039(0).jpg
+train,TURN_LEFT,,20261204_190039_0,20261204_190039.jpg
+train,TURN_LEFT,,20261204_190040(0)_0,20261204_190040(0).jpg
+train,TURN_LEFT,,20261204_190040_0,20261204_190040.jpg
+train,TURN_LEFT,,20261204_190041_0,20261204_190041.jpg
+train,TURN_LEFT,,20261204_190042(0)_0,20261204_190042(0).jpg
+train,TURN_LEFT,,20261204_190042_0,20261204_190042.jpg
+train,TURN_LEFT,,20261204_190044_0,20261204_190044.jpg
+train,TURN_LEFT,,20261204_190045(0)_0,20261204_190045(0).jpg
+train,TURN_LEFT,,20261204_190046(0)_0,20261204_190046(0).jpg
+train,TURN_LEFT,,20261204_190046_0,20261204_190046.jpg
+train,TURN_LEFT,,20261204_190047(0)_0,20261204_190047(0).jpg
+train,TURN_LEFT,,20261204_190048(0)_0,20261204_190048(0).jpg
+train,TURN_LEFT,,20261204_190048_0,20261204_190048.jpg
+train,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.36_(4)_0,WhatsApp Image 2026-12-04 at 18.13.36 (4).jpeg
+train,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.37_(1)_0,WhatsApp Image 2026-12-04 at 18.13.37 (1).jpeg
+train,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.37_(2)_0,WhatsApp Image 2026-12-04 at 18.13.37 (2).jpeg
+train,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.37_(3)_0,WhatsApp Image 2026-12-04 at 18.13.37 (3).jpeg
+train,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.37_(4)_0,WhatsApp Image 2026-12-04 at 18.13.37 (4).jpeg
+train,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.37_0,WhatsApp Image 2026-12-04 at 18.13.37.jpeg
+train,TURN_RIGHT,,20261204_190058(0)_0,20261204_190058(0).jpg
+train,TURN_RIGHT,,20261204_190058_0,20261204_190058.jpg
+train,TURN_RIGHT,,20261204_190059(0)_0,20261204_190059(0).jpg
+train,TURN_RIGHT,,20261204_190100_0,20261204_190100.jpg
+train,TURN_RIGHT,,20261204_190101(0)_0,20261204_190101(0).jpg
+train,TURN_RIGHT,,20261204_190101_0,20261204_190101.jpg
+train,TURN_RIGHT,,20261204_190102(0)_0,20261204_190102(0).jpg
+train,TURN_RIGHT,,20261204_190102_0,20261204_190102.jpg
+train,TURN_RIGHT,,20261204_190103_0,20261204_190103.jpg
+train,TURN_RIGHT,,20261204_190104(0)_0,20261204_190104(0).jpg
+train,TURN_RIGHT,,20261204_190104_0,20261204_190104.jpg
+train,TURN_RIGHT,,20261204_190105(0)_0,20261204_190105(0).jpg
+train,TURN_RIGHT,,20261204_190106(0)_0,20261204_190106(0).jpg
+train,TURN_RIGHT,,20261204_190107(0)_0,20261204_190107(0).jpg
+train,TURN_RIGHT,,20261204_190107_0,20261204_190107.jpg
+train,TURN_RIGHT,,20261204_190108(0)_0,20261204_190108(0).jpg
+train,TURN_RIGHT,,20261204_190110(0)_0,20261204_190110(0).jpg
+train,TURN_RIGHT,,20261204_190110_0,20261204_190110.jpg
+train,TURN_RIGHT,,20261204_190111_0,20261204_190111.jpg
+train,TURN_RIGHT,,20261204_190112(0)_0,20261204_190112(0).jpg
+train,TURN_RIGHT,,20261204_190112_0,20261204_190112.jpg
+train,TURN_RIGHT,,20261204_190113_0,20261204_190113.jpg
+val,FUEL,,20261204_190234(0)_0,20261204_190234(0).jpg
+val,FUEL,,20261204_190315(0)_0,20261204_190315(0).jpg
+val,FUEL,,20261204_190318_0,20261204_190318.jpg
+val,FUEL,,WhatsApp_Image_2026-12-04_at_18.12.57_0,WhatsApp Image 2026-12-04 at 18.12.57.jpeg
+val,FUEL,,WhatsApp_Image_2026-12-04_at_18.13.00_(2)_0,WhatsApp Image 2026-12-04 at 18.13.00 (2).jpeg
+val,LIGHTNING,,20261204_190150(0)_0,20261204_190150(0).jpg
+val,LIGHTNING,,20261204_190157(0)_0,20261204_190157(0).jpg
+val,LIGHTNING,,WhatsApp_Image_2026-12-04_at_18.13.36_(2)_0,WhatsApp Image 2026-12-04 at 18.13.36 (2).jpeg
+val,LIGHTNING,,WhatsApp_Image_2026-12-04_at_18.13.36_0,WhatsApp Image 2026-12-04 at 18.13.36.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.33 (2).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.33_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.33 (2).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.34_bg0,WhatsApp Image 2026-12-04 at 18.12.34.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.34_bg1,WhatsApp Image 2026-12-04 at 18.12.34.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.35_bg0,WhatsApp Image 2026-12-04 at 18.12.35.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.35_bg1,WhatsApp Image 2026-12-04 at 18.12.35.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.37 (2).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.37_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.37 (2).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.42_bg0,WhatsApp Image 2026-12-04 at 18.12.42.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.42_bg1,WhatsApp Image 2026-12-04 at 18.12.42.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.43_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.43 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.43_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.43 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.44_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.44 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.44_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.44 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.47_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.47 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.47_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.47 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.50_(1)_bg0,WhatsApp Image 2026-12-04 at 18.12.50 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.50_(1)_bg1,WhatsApp Image 2026-12-04 at 18.12.50 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(2)_bg0,WhatsApp Image 2026-12-04 at 18.12.58 (2).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(2)_bg1,WhatsApp Image 2026-12-04 at 18.12.58 (2).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(3)_bg0,WhatsApp Image 2026-12-04 at 18.12.58 (3).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.12.58_(3)_bg1,WhatsApp Image 2026-12-04 at 18.12.58 (3).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.00_(3)_bg0,WhatsApp Image 2026-12-04 at 18.13.00 (3).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.00_(3)_bg1,WhatsApp Image 2026-12-04 at 18.13.00 (3).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.28_(1)_bg0,WhatsApp Image 2026-12-04 at 18.13.28 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.28_(1)_bg1,WhatsApp Image 2026-12-04 at 18.13.28 (1).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.28_bg0,WhatsApp Image 2026-12-04 at 18.13.28.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.28_bg1,WhatsApp Image 2026-12-04 at 18.13.28.jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(3)_bg0,WhatsApp Image 2026-12-04 at 18.13.35 (3).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.35_(3)_bg1,WhatsApp Image 2026-12-04 at 18.13.35 (3).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.40_(2)_bg0,WhatsApp Image 2026-12-04 at 18.13.40 (2).jpeg
+val,NONE,,WhatsApp_Image_2026-12-04_at_18.13.40_(2)_bg1,WhatsApp Image 2026-12-04 at 18.13.40 (2).jpeg
+val,ROUNDABOUT,2,20261204_190326(0)_0,20261204_190326(0).jpg
+val,ROUNDABOUT,2,20261204_190327(0)_0,20261204_190327(0).jpg
+val,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_18.13.02_(5)_0,WhatsApp Image 2026-12-04 at 18.13.02 (5).jpeg
+val,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.52_(1)_0,WhatsApp Image 2026-12-04 at 20.03.52 (1).jpeg
+val,ROUNDABOUT,2,WhatsApp_Image_2026-12-04_at_20.03.52_(2)_0,WhatsApp Image 2026-12-04 at 20.03.52 (2).jpeg
+val,ROUNDABOUT,3,20261204_190123(0)_0,20261204_190123(0).jpg
+val,ROUNDABOUT,3,20261204_190123_0,20261204_190123.jpg
+val,ROUNDABOUT,3,20261204_190128(0)_0,20261204_190128(0).jpg
+val,ROUNDABOUT,3,20261204_190134_0,20261204_190134.jpg
+val,ROUNDABOUT,3,20261204_200836_0,20261204_200836.jpg
+val,ROUNDABOUT,3,20261204_200907(0)_0,20261204_200907(0).jpg
+val,ROUNDABOUT,4,20261204_190018(3)_0,20261204_190018(3).jpg
+val,ROUNDABOUT,4,20261204_190019(2)_0,20261204_190019(2).jpg
+val,ROUNDABOUT,4,20261204_190021(0)_0,20261204_190021(0).jpg
+val,ROUNDABOUT,4,20261204_200836_1,20261204_200836.jpg
+val,TURN_LEFT,,20261204_190033(1)_0,20261204_190033(1).jpg
+val,TURN_LEFT,,20261204_190038(1)_0,20261204_190038(1).jpg
+val,TURN_LEFT,,20261204_190043_0,20261204_190043.jpg
+val,TURN_LEFT,,20261204_190045_0,20261204_190045.jpg
+val,TURN_LEFT,,20261204_190047_0,20261204_190047.jpg
+val,TURN_LEFT,,WhatsApp_Image_2026-12-04_at_18.13.36_(3)_0,WhatsApp Image 2026-12-04 at 18.13.36 (3).jpeg
+val,TURN_RIGHT,,20261204_190059_0,20261204_190059.jpg
+val,TURN_RIGHT,,20261204_190103(0)_0,20261204_190103(0).jpg
+val,TURN_RIGHT,,20261204_190108_0,20261204_190108.jpg
+val,TURN_RIGHT,,20261204_190109_0,20261204_190109.jpg
+val,TURN_RIGHT,,20261204_200836_2,20261204_200836.jpg
