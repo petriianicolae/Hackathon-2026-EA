@@ -1,0 +1,6 @@
+xpm_cdc.sv,systemverilog,xpm,../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv,incdir="../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+xpm_memory.sv,systemverilog,xpm,../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv,incdir="../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+xpm_VCOMP.vhd,vhdl,xpm,../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/ip/xpm/xpm_VCOMP.vhd,incdir="../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+blk_mem_gen_v8_4.v,verilog,blk_mem_gen_v8_4_13,../../../ipstatic/simulation/blk_mem_gen_v8_4.v,incdir="../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+video_bram_ip.v,verilog,xil_defaultlib,../../../../project_1.gen/sources_1/ip/video_bram_ip/sim/video_bram_ip.v,incdir="../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v

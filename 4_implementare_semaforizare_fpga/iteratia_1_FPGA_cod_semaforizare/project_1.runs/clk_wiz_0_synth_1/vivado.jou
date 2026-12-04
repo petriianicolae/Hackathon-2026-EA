@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Aug 12 21:28:30 2026
+# Process ID         : 23500
+# Current directory  : C:/Users/petri/Desktop/generator_clk_fft_microfon_stanga_dreapta/project_1/project_1.runs/clk_wiz_0_synth_1
+# Command line       : vivado.exe -log clk_wiz_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source clk_wiz_0.tcl
+# Log file           : C:/Users/petri/Desktop/generator_clk_fft_microfon_stanga_dreapta/project_1/project_1.runs/clk_wiz_0_synth_1/clk_wiz_0.vds
+# Journal file       : C:/Users/petri/Desktop/generator_clk_fft_microfon_stanga_dreapta/project_1/project_1.runs/clk_wiz_0_synth_1\vivado.jou
+# Running On         : Petriia
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1355U
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 33974 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36121 MB
+# Available Virtual  : 14237 MB
+#-----------------------------------------------------------
+source clk_wiz_0.tcl -notrace

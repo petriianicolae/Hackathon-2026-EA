@@ -1,0 +1,7 @@
+verilog xil_defaultlib -i "../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+"../../../../project_1.gen/sources_1/ip/video_bram_ip/sim/video_bram_ip.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
